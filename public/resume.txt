@@ -1,0 +1,7 @@
+Sina - AppSec Engineer Resume.
+(This is a placeholder for the actual PDF).
+
+Education: Bachelors in Computer Science and IT
+Job: AppSec Engineer
+Certifications: AWS CCP, AWS Solutions Architect, CompTIA Security+
+Skills: AWS, AWS Security, Application Security using F5 BIG-IP, AppSec using Zscaler services, NGINX
